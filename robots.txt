@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maxwebagency.github.io/sitemap.xml
+Sitemap: https://maxwebagency.github.io/pyatyy-kvartal/sitemap.xml
+Sitemap: https://maxwebagency.github.io/eleganthotelolginka/sitemap.xml
+Sitemap: https://maxwebagency.github.io/burgervil-kitsune/sitemap.xml
